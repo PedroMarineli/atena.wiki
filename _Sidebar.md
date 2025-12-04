@@ -1,5 +1,4 @@
 ### 🏠 Projeto Atena
-* [[Home]]
 * [[Especificação de Requisitos (SRS)]]
 
 ### 📂 Módulos do Sistema
